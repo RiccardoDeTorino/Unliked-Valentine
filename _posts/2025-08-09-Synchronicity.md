@@ -2,7 +2,7 @@
 title: "When the Universe Whispers Your Path"
 tagline: "A Guide Through Synchronicity's Sacred Currents"
 date: 2025-08-09
-tags: []
+tags: [synchronicity, meaningful coincidence, unconscious mind, jung, patterns, significance, ego structure, grief, archetypes, symbols, shadow side, projection, trauma, pattern recognition, integration, purpose, alignment, resonance, reconfiguration, coincidence, broadcast, frequency, tuning fork, external world, inner state, outer event, felt sense, prefrontal cortex, ego, self, self-awareness, self-integration, consciousness]
 
 header:
   image: /assets/images/Synchronicity.jpg
