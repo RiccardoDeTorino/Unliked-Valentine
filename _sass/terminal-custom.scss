@@ -99,7 +99,7 @@ article.page,
 /* Ensure no transparent backgrounds */
 .page__hero,
 .page__hero--overlay {
-  background-color: #cc4400 !important;
+  background-color: #1a0d00 !important;
   background-image: none !important;
 }
 
@@ -205,33 +205,9 @@ article.page,
   display: block !important;
 }
 
-/* Masthead bar - orange theme - HIGH SPECIFICITY */
-.masthead,
-.masthead__inner-wrap,
-.masthead .masthead__inner-wrap {
-  background-color: #1a0d00 !important;
-}
-
-/* Masthead title link */
-.masthead .site-title,
-.masthead .site-title a {
+/* Masthead site title slightly larger */
+.site-title {
   font-size: 1.5em !important;
-  color: #ff8c00 !important;
-}
-
-/* Navigation links */
-.masthead__menu a {
-  color: #fffd86 !important;
-}
-
-.masthead__menu a:hover {
-  color: #ff8c00 !important;
-}
-
-/* Override any theme defaults */
-.masthead,
-.masthead * {
-  background-color: #1a0d00 !important;
 }
 
 /* Header image beneath tagline */
@@ -554,7 +530,7 @@ button:focus::after {
 }
 
 .page__content a:hover {
-  color: #ff8c00 !important;
+  color: #fffd86 !important;
 }
 
 /* ==========================================================================
