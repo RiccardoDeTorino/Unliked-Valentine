@@ -210,6 +210,31 @@ article.page,
   font-size: 1.5em !important;
 }
 
+/* Masthead bar - orange theme */
+.masthead {
+  background-color: #1a0d00 !important;
+  border-bottom: 2px solid #ff8c00;
+}
+
+.masthead__inner-wrap {
+  background-color: transparent;
+}
+
+/* Site title link */
+.site-title {
+  font-size: 1.5em !important;
+  color: #ff8c00 !important;
+}
+
+/* Navigation links */
+.masthead__menu a {
+  color: #fffd86 !important;
+}
+
+.masthead__menu a:hover {
+  color: #ff8c00 !important;
+}
+
 /* Header image beneath tagline */
 .page__header-image {
   margin: 1.5em 0 !important;
