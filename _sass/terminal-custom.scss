@@ -254,14 +254,14 @@ article.page,
   color: #e0e0e0 !important;
 }
 
-/* Keep headings green */
+/* Headings match body text color */
 .page__content h1,
 .page__content h2,
 .page__content h3,
 .page__content h4,
 .page__content h5,
 .page__content h6 {
-  color: #00ff41 !important;
+  color: #e0e0e0 !important;
 }
 
 /* Keep code green */
@@ -272,13 +272,13 @@ article.page,
   color: #00ff41 !important;
 }
 
-/* Links stay green */
+/* Links match body text color */
 .page__content a {
-  color: #00ff41 !important;
+  color: #e0e0e0 !important;
 }
 
 .page__content a:hover {
-  color: #00cc33 !important;
+  color: #00ff41 !important;
 }
 
 /* ==========================================================================
@@ -313,21 +313,7 @@ article.page,
 .grid__item .archive__item-teaser {
   overflow: hidden;
   border-radius: $border-radius;
-  
-  @include breakpoint($small) {
-    height: 400px !important;
-    max-height: none !important;
-  }
-  
-  @include breakpoint($medium) {
-    height: 350px !important;
-    max-height: none !important;
-  }
-  
-  @include breakpoint($large) {
-    height: 500px !important;
-    max-height: none !important;
-  }
+  max-height: none !important;  // override theme max-height constraints
   
   .archive__item-teaser-link {
     display: block;
@@ -336,11 +322,18 @@ article.page,
     
     img {
       width: 100%;
-      height: 100%;
+      height: auto;
       object-fit: cover;
       transition: transform 0.3s ease;
     }
   }
+}
+
+// Widen teaser images beyond content width
+.grid__item .archive__item-teaser {
+  margin-left: -1rem;
+  margin-right: -1rem;
+  width: calc(100% + 2rem);
 }
 
 // Make grid items full width - single column
@@ -393,14 +386,11 @@ body::before {
       ellipse at center,
       transparent 50%,
       rgba(0, 20, 0, 0.3) 100%
-    ),
-    /* Subtle noise/grain */
-    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    );
   
   background-size: 
     100% 4px,    /* Scanline spacing */
-    100% 100%,   /* Vignette */
-    256px 256px; /* Noise */
+    100% 100%;   /* Vignette */
     
   animation: crt-flicker 0.15s infinite linear alternate;
 }
@@ -429,10 +419,63 @@ button:focus::after {
   51%, 100% { opacity: 0; }
 }
 
-/* Title below image in grid
+// Share buttons uniform width
+.page__share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  
+  .page__share-title {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  .btn {
+    flex: 1 1 auto;
+    min-width: 120px;
+    max-width: 180px;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+  
+  .copy-link-btn {
+    flex: 0 0 auto;
+  }
+}
+
+// Author tagline - simple line
+.author__tagline {
+  font-size: inherit;
+  line-height: 1.5;
+  color: inherit;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;  // added space below
+  font-style: italic;
+  
+  i {
+    margin-right: 0.5rem;
+    opacity: 0.7;
+  }
+}
+
+// Author bio - ensure consistent sizing
+.author__bio {
+  font-size: inherit !important;
+  line-height: 1.5 !important;
+  color: #ffffff !important;
+}
+
+.author__name {
+  color: #ffffff !important;
+}
+
+// Title below image in grid
 .grid__item .archive__item-teaser-title {
   margin: 0.75rem 0 0;
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-weight: 600;
   line-height: 1.3;
   text-align: center;
