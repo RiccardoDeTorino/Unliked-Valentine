@@ -255,6 +255,15 @@ article.page,
   background: #1a1400 !important;
   color: #ff8c00 !important;
   transition: all 0.2s ease !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+  border-radius: 0.25rem !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
 }
 
 .btn--orange:hover {
@@ -262,6 +271,47 @@ article.page,
   color: #ff8c00 !important;
   box-shadow: 0 0 10px rgba(255, 140, 0, 0.3) !important;
   transform: translateY(-1px) !important;
+}
+
+.btn--orange:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.4) !important;
+}
+
+.btn--orange i {
+  margin-right: 0.5em !important;
+}
+
+/* Ensure button.btn--orange matches a.btn--orange exactly */
+button.btn--orange,
+a.btn--orange {
+  background: #1a1400 !important;
+  color: #ff8c00 !important;
+  border: 1px solid #332200 !important;
+  font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+  border-radius: 0.25rem !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+}
+
+button.btn--orange:hover,
+a.btn--orange:hover {
+  background: #332200 !important;
+  color: #ff8c00 !important;
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.3) !important;
+  transform: translateY(-1px) !important;
+}
+
+button.btn--orange:focus,
+a.btn--orange:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.4) !important;
 }
 
 .btn--orange i {
