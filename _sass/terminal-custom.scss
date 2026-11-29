@@ -558,11 +558,64 @@ button:focus::after {
   text-decoration: none !important;
 }
 
-/* Remove underline from ALL link hovers - comprehensive */
+/* Remove underline from ALL link states - comprehensive */
 a:hover,
 a:focus,
-a:active {
+a:active,
+a:visited {
   text-decoration: none !important;
+  background-image: none !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+a:hover::before,
+a:hover::after,
+a:focus::before,
+a:focus::after,
+a:active::before,
+a:active::after {
+  display: none !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Override any theme link transitions */
+a {
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none !important;
+  background-image: none !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove any pseudo-element underlines */
+a::before,
+a::after,
+a:hover::before,
+a:hover::after,
+a:focus::before,
+a:focus::after {
+  content: none !important;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
 }
 
 /* ==========================================================================
