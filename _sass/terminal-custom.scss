@@ -558,8 +558,10 @@ button:focus::after {
   text-decoration: none !important;
 }
 
-/* Remove underline from ALL link hovers */
-a:hover {
+/* Remove underline from ALL link hovers - comprehensive */
+a:hover,
+a:focus,
+a:active {
   text-decoration: none !important;
 }
 
