@@ -13,7 +13,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 }
 
 .ais-search-box .ais-search-box--input {
-  background-color: #0d1a0d;
+  background-color: #521477;
 }
 
 /* Selection color */
@@ -26,8 +26,8 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 .terminal-prompt {
   font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
   color: #c327ab;
-  background: #0a0f0a;
-  border: 1px solid #003311;
+  background: #521477;
+  border: 1px solid #7e04c4;
   border-radius: 4px;
   padding: 1rem 1.5rem;
   margin: 1rem 0;
@@ -51,9 +51,9 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 /* Terminal output block */
 .terminal-output {
   font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
-  color: #00cc33;
-  background: #0d1a0d;
-  border: 1px solid #003311;
+  color: #fffd86;
+  background: #521477;
+  border: 1px solid #7e04c4;
   border-radius: 4px;
   padding: 1rem 1.5rem;
   margin: 1rem 0;
@@ -65,18 +65,18 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 /* Command style inline */
 .cmd {
   font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
-  background: #0d1a0d;
-  color: #00ff41;
+  background: #521477;
+  color: #fffd86;
   padding: 0.15em 0.4em;
   border-radius: 3px;
-  border: 1px solid #003311;
+  border: 1px solid #7e04c4;
   font-size: 0.9em;
 }
 
 /* Path style */
 .path {
   font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
-  color: #00aa33;
+  color: #fffd86;
 }
 
 /* Force consistent background everywhere - same as home page */
