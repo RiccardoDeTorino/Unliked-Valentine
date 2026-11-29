@@ -25,7 +25,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 /* Terminal prompt style */
 .terminal-prompt {
   font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
-  color: #00ff41;
+  color: #c327ab;
   background: #0a0f0a;
   border: 1px solid #003311;
   border-radius: 4px;
@@ -37,7 +37,7 @@ html, body, h1, h2, h3, h4, h5, h6, p, li, span, div, a, .nav__list, .btn, input
 
 .terminal-prompt::before {
   content: "user@lux-obscura:~$ ";
-  color: #00ff41;
+  color: #c327ab;
   opacity: 0.7;
 }
 
@@ -409,7 +409,7 @@ img {
 a:focus::after,
 button:focus::after {
   content: "_";
-  color: #00ff41;
+  color: #fffd86;
   animation: blink 1s infinite;
   margin-left: 2px;
 }
