@@ -604,6 +604,11 @@ button:focus::after {
   color: #ff8c00 !important;
 }
 
+/* Add space between tags/taxonomy and comments section */
+.page__comments {
+  margin-top: 3rem !important;
+}
+
 /* Keep orange link colors */
 .page__content a {
   color: #ff8c00 !important;
