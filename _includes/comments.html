@@ -85,13 +85,7 @@
                   <div class="g-recaptcha" data-sitekey="{{ site.reCaptcha.siteKey }}"></div>
                 </div>
               {% endif %}
-              <div class="form-group">
-                <button type="submit" id="comment-form-submit" tabindex="5" class="btn btn--primary btn--large">{{ site.data.ui-text[locale].comment_btn_submit | default: "Submit Comment" }}</button>
-              </div>
-            </form>
-          </div>
-          <!-- End new comment form -->
-          {% if site.reCaptcha.siteKey %}<script async src="https://www.google.com/recaptcha/api.js"></script>{% endif %}
+{% if site.reCaptcha.siteKey %}<script async src="https://www.google.com/recaptcha/api.js"></script>{% endif %}
         {% endif %}
       </section>
     {% when "staticman" %}
@@ -161,12 +155,12 @@
                 <strong class="js-notice-text"></strong>
               </p>
               <!-- End comment form alert messaging -->
-              <div class="form-group">
-                <button type="submit" id="comment-form-submit" tabindex="5" class="btn btn--primary btn--large">{{ site.data.ui-text[locale].comment_btn_submit | default: "Submit Comment" }}</button>
+<div class="form-group">
+                <button type="submit" id="comment-form-submit" tabindex="5" class="btn btn--orange btn--large">{{ site.data.ui-text[locale].comment_btn_submit | default: "Submit Comment" }}</button>
               </div>
-            </form>
-          </div>
-          <!-- End new comment form -->
+              </form>
+              </div>
+              <!-- End new comment form -->
         {% endif %}
       </section>
     {% when "utterances" %}
