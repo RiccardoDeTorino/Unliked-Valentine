@@ -555,6 +555,12 @@ button:focus::after {
 
 .page__content a:hover {
   color: #ff8c00 !important;
+  text-decoration: none !important;
+}
+
+/* Remove underline from ALL link hovers */
+a:hover {
+  text-decoration: none !important;
 }
 
 /* ==========================================================================
