@@ -205,23 +205,17 @@ article.page,
   display: block !important;
 }
 
-/* Masthead site title slightly larger */
-.site-title {
-  font-size: 1.5em !important;
-}
-
-/* Masthead bar - orange theme */
-.masthead {
+/* Masthead bar - orange theme - HIGH SPECIFICITY */
+.masthead,
+.masthead__inner-wrap,
+.masthead .masthead__inner-wrap {
   background-color: #1a0d00 !important;
   border-bottom: 2px solid #ff8c00;
 }
 
-.masthead__inner-wrap {
-  background-color: transparent;
-}
-
-/* Site title link */
-.site-title {
+/* Masthead title link */
+.masthead .site-title,
+.masthead .site-title a {
   font-size: 1.5em !important;
   color: #ff8c00 !important;
 }
@@ -233,6 +227,12 @@ article.page,
 
 .masthead__menu a:hover {
   color: #ff8c00 !important;
+}
+
+/* Override any theme defaults */
+.masthead,
+.masthead * {
+  background-color: #1a0d00 !important;
 }
 
 /* Header image beneath tagline */
