@@ -481,12 +481,12 @@ button:focus::after {
   text-align: center;
   
   a {
-    color: #00ff41 !important;
+    color: #fffd86 !important;
     text-decoration: none;
     transition: color 0.2s ease;
     
     &:hover {
-      color: #00cc33 !important;
+      color: #f8f6bc !important;
       text-decoration: underline;
     }
   }
