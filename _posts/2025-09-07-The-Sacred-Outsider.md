@@ -26,24 +26,16 @@ tags:
   - boundaries
   - boundary-setting
   - spiritual-bypassing
-  - individuation
-  - individuation-process
   - wounded-healer
   - synchronicity
   - soul-purpose
+  - soul-purpose
   - soul-work
   - deep-feeling
-  - high-sensitivity
-  - highly-sensitive-person
-  - empath
+  - empathy
   - intuition
-  - boundaries
-  - boundary-setting
   - inner-child-work
   - self-acceptance
-  - spiritual-bypassing
-  - synchronicity
-  - shadow-integration
 
 header:
   image: /assets/images/The-Sacred-Outsider.jpg
