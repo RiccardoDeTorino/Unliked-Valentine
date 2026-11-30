@@ -501,7 +501,7 @@ button:focus::after {
   51%, 100% { opacity: 0; }
 }
 
-/* Share buttons uniform width */
+// Share buttons - stretch/shrink with text length
 .page__share {
   display: flex;
   flex-wrap: wrap;
@@ -514,13 +514,11 @@ button:focus::after {
   }
   
   .btn {
-    flex: 1 1 auto !important;
+    flex: 1 1 auto;
     justify-content: center;
-    white-space: nowrap !important;
+    white-space: nowrap;
     padding: 0.5rem 0.75rem;
     font-size: 0.8rem;
-    min-width: 0 !important;
-    max-width: none !important;
   }
   
   .copy-link-btn {
@@ -528,12 +526,20 @@ button:focus::after {
   }
 }
 
-/* Comment form button - stretch to available width */
+// Comment link button - match share button shape
+.page__comment-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+// Comment form button - stretch to available width
 .page__comments-form .btn,
 .page__comments-form button {
-  flex: 1 1 auto !important;
-  min-width: 0 !important;
-  max-width: none !important;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
 }
 
 // Author tagline - simple line
