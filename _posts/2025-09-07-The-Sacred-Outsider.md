@@ -2,7 +2,7 @@
 title: "The Sacred Outsider"
 tagline: "Why Your Pain Is the Price of Perception and Your Silence Prepares You for a Higher Voice"
 date: 2025-09-07
-tags: [sacred outsider, outsider, highly sensitive person, empath, empathic, shadow work, carl jung, jungian psychology, individuation, trauma healing, authenticity, spiritual awakening, awakening, inner work, emotional honesty, boundaries, spiritual bypassing, wounded healer, synchronicity, soul purpose, deep feeling, empathy, intuition, inner child work, self acceptance]
+tags: [sacred outsider, outsider, highly sensitive person, empath, shadow work, carl jung, jungian psychology, individuation, trauma healing, authenticity, spiritual awakening, awakening, inner work, emotional honesty, boundaries, spiritual bypassing, wounded healer, synchronicity, soul purpose, deep feeling, intuition, inner child work, self acceptance]
 
 header:
   image: /assets/images/The-Sacred-Outsider.jpg
