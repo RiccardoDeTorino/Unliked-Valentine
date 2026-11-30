@@ -2,7 +2,7 @@
 title: "The Invisible Template"
 tagline: "How Ancient Authority Patterns Manufacture Modern Political Captivity"
 date: 2026-01-08
-tags: []
+tags: [political conviction, physiological memory, ideological choice, father figure pattern, pre-verbal installation, serotonin-regulated hierarchies, amygdala-driven threat detection, authoritarian leader rhetorical, unconscious loop, dictator cycle, social animal hierarchy, neurochemistry, vervet monkeys research, brain imaging studies, twin studies, authoritarian parenting, authoritative parenting, attachment theory, populist leaders, national essentialism, cognitive need for simplicity, perceptual bias toward threat, cognitive need for closure, archetypal language, brain imaging (reward/Threat), dangerous worldview, political leaders public identity, body processing (vocal pitch, facial structure), leader-follower dynamic, threat amplifying effect, neuroimaging work, social information processing, regulatory focus theory,]
 
 header:
   image: /assets/images/The-Invisible-Template.jpg
