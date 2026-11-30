@@ -504,37 +504,30 @@ button:focus::after {
 // Share / Comment buttons - stretch/shrink with text length
 .page__share,
 .page__comment-link {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr)); /* flexible columns */
-  grid-auto-flow: dense;
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
   align-items: center;
   
   .page__share-title {
-    grid-column: 1 / -1;
+    width: 100%;
     margin-bottom: 0.5rem;
   }
   
   .btn {
-    justify-self: stretch;
+    flex: 1 1 auto;
     justify-content: center;
     white-space: nowrap;
     padding: 0.5rem 0.75rem;
     font-size: 0.8rem;
     min-width: 0;
+    max-width: none;
   }
   
   .copy-link-btn {
-    grid-column: 1 / -1;
-    justify-self: center;
     flex: 0 0 auto;
+    margin-inline-start: auto;
   }
-  
-  // Force exact row layout: 3 | 4 | 4 | 1
-  // Row 1 (after title): 3 buttons
-  .btn:nth-of-type(4) { grid-column: 1; }  // Bluesky starts row 2
-  .btn:nth-of-type(8) { grid-column: 1; }  // Quora starts row 3
-  .btn:nth-of-type(12) { grid-column: 1; } // next would start row 4
 }
 
 // Comment form button - match share button shape
