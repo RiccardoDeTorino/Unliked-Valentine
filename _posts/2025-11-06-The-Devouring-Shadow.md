@@ -2,7 +2,7 @@
 title: "The Devouring Shadow: Understanding the Archetypal Forces Shaping Modern Masculinity and Cultural Decline"
 tagline: "An Exploration of the Terrible Mother Archetype's Influence on Contemporary Society"
 date: 2025-11-06
-tags: []
+tags: [Terrible Mother, Great Mother, psychological castration, death instinct, blood fertilization, vagina dentata, psychological fragmentation, death cults, ecological renewal, ritualistic shedding, liturgical shape, due process, psychological wholeness, surrender, psychological regression, early relational trauma, primary caregiver, developmental pathways, heroic struggle, integration, cultural narratives, gender dynamics, media framing, cultural polarization, psychological literacy, Jungian framework, mythological parallel, case files, research literature, developmental risk, criminal behavior, sacrificial dynamics, regressive pull,]
 
 header:
   image: /assets/images/The-Devouring-Shadow.jpg
