@@ -2,7 +2,7 @@
 title: "The Sacred Outsider"
 tagline: "Why Your Pain Is the Price of Perception and Your Silence Prepares You for a Higher Voice"
 date: 2025-09-07
-tags: [sacred outsider,]
+tags: [sacred outsider, sensitivity, shadow, grounding, truth, performative, loneliness, healing, discomfort, group identity, friendships dissolving, energy shift, grief, mask, boundaries, spiritual bypassing, wounding, individuation, alchemical, scars, belonging, ego projection, synchronicities, inauthenticity, rebellion, intuition, unconscious, comfort zone, transformation, fracture, light, medicine, presence,]
 
 header:
   image: /assets/images/The-Sacred-Outsider.jpg
