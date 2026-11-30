@@ -519,6 +519,8 @@ button:focus::after {
     white-space: nowrap !important;
     padding: 0.5rem 0.75rem;
     font-size: 0.8rem;
+    min-width: 0 !important;
+    max-width: none !important;
   }
   
   /* Comment form button - stretch to available width */
