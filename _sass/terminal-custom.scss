@@ -523,17 +523,17 @@ button:focus::after {
     max-width: none !important;
   }
   
-  /* Comment form button - stretch to available width */
-  .page__comments-form .btn,
-  .page__comments-form button {
-    flex: 1 1 auto !important;
-    min-width: 0 !important;
-    max-width: none !important;
-  }
-  
   .copy-link-btn {
     flex: 0 0 auto;
   }
+}
+
+/* Comment form button - stretch to available width */
+.page__comments-form .btn,
+.page__comments-form button {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
 }
 
 // Author tagline - simple line
