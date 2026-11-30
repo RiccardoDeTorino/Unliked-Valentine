@@ -2,7 +2,48 @@
 title: "The Sacred Outsider"
 tagline: "Why Your Pain Is the Price of Perception and Your Silence Prepares You for a Higher Voice"
 date: 2025-09-07
-tags: []
+tags:
+  - sacred-outsider
+  - outsider
+  - high-sensitivity
+  - highly-sensitive-person
+  - empath
+  - empathic
+  - shadow-work
+  - shadow-integration
+  - carl-jung
+  - jungian-psychology
+  - individuation
+  - individuation-process
+  - trauma-healing
+  - trauma-integration
+  - authenticity
+  - authentic-living
+  - spiritual-awakening
+  - awakening
+  - inner-work
+  - emotional-honesty
+  - boundaries
+  - boundary-setting
+  - spiritual-bypassing
+  - individuation
+  - individuation-process
+  - wounded-healer
+  - synchronicity
+  - soul-purpose
+  - soul-work
+  - deep-feeling
+  - high-sensitivity
+  - highly-sensitive-person
+  - empath
+  - intuition
+  - boundaries
+  - boundary-setting
+  - inner-child-work
+  - self-acceptance
+  - spiritual-bypassing
+  - synchronicity
+  - shadow-integration
 
 header:
   image: /assets/images/The-Sacred-Outsider.jpg
