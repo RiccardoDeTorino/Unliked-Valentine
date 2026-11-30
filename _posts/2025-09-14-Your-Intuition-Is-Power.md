@@ -2,7 +2,7 @@
 title: "Your Intuition Is Power: From Burden to Beacon"
 tagline: "How Intuitive Introverts Transform Sensitivity into Strength and Isolation into Insight"
 date: 2025-09-14
-tags: []
+tags: [introverted intuition, intuition, archetypes, shadow work, sensitivity, isolation, individuation, symbolic thinking, pattern recognition, insight, perception, unconscious, transformation, healing, boundaries, projection, complex, solitude, depth psychology, wounded healer, psychic sensitivity, symbolic literacy, metaphor, dream interpretation, inner voice, inner critic, spiritual bypassing, psychological grounding, body awareness, embodiment, containment, future orientation, authenticity,]
 
 header:
   image: /assets/images/Your-Intuition-Is-Power.jpg
