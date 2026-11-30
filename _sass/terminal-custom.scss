@@ -501,8 +501,9 @@ button:focus::after {
   51%, 100% { opacity: 0; }
 }
 
-// Share buttons - stretch/shrink with text length
-.page__share {
+// Share / Comment buttons - stretch/shrink with text length
+.page__share,
+.page__comment-link {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -519,6 +520,8 @@ button:focus::after {
     white-space: nowrap;
     padding: 0.5rem 0.75rem;
     font-size: 0.8rem;
+    min-width: 0;
+    max-width: none;
   }
   
   .copy-link-btn {
@@ -526,18 +529,14 @@ button:focus::after {
   }
 }
 
-// Comment link button - match share button shape
-.page__comment-link {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  align-items: center;
-}
-
-// Comment form button - stretch to available width
+// Comment form button - match share button shape
 .page__comments-form .btn,
 .page__comments-form button {
   flex: 1 1 auto;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8rem;
   min-width: 0;
   max-width: none;
 }
